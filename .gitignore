@@ -1,0 +1,9 @@
+.venv/
+.venv-py39-backup/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+project.db*
+data/backups/
+Clinical_data/
+CXR8/
